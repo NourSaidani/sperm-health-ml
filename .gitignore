@@ -1,2 +1,27 @@
-.venv/
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+
+# Temporary and generated archives
+*.zip
+*.tmp
+~$*.docx
+~$*.xlsx
